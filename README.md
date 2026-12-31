@@ -1,5 +1,7 @@
 # 琵琶湖 3D地形図
 
+**[3D地形図を開く](https://atchyxx.github.io/biwako-3d/)**（約23MB）
+
 - `biwako.html` … Three.js版。ダブルクリックでブラウザに開く（ネット接続不要）
 - `blender/*.png` … Blenderの完成画像
 - `blender/*.blend` … 編集できるBlenderシーン（1つ237MBあるため、GitHubには含まない。`scripts/blender_scene.py` で作り直せる）
