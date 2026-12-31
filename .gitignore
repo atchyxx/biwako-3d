@@ -1,0 +1,5 @@
+.DS_Store
+# GitHubの上限（100MB）を超えるため除外。scripts/blender_scene.py で作り直せる
+*.blend
+*.blend1
+node_modules/
